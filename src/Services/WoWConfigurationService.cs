@@ -187,6 +187,7 @@ public class WoWConfigurationService
             "_classic_" => WoWClientType.Classic,
             "_classic_era_" => WoWClientType.ClassicEra,
             "_classic_titan_" => WoWClientType.ClassicTitan,
+            "_forever_" => WoWClientType.Forever,
             "_ptr_" => WoWClientType.PTR,
             "_xptr_" => WoWClientType.XPTR,
             "_beta_" => WoWClientType.Beta,

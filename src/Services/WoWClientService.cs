@@ -40,6 +40,7 @@ public class WoWClientService : IWoWClientService
             await TryDetectClient(clients, basePath, "_classic_", WoWClientType.Classic);
             await TryDetectClient(clients, basePath, "_classic_era_", WoWClientType.ClassicEra);
             await TryDetectClient(clients, basePath, "_classic_titan_", WoWClientType.ClassicTitan);
+            await TryDetectClient(clients, basePath, "_forever_", WoWClientType.Forever);
             await TryDetectClient(clients, basePath, "_ptr_", WoWClientType.PTR);
             await TryDetectClient(clients, basePath, "_xptr_", WoWClientType.XPTR);
             await TryDetectClient(clients, basePath, "_beta_", WoWClientType.Beta);
@@ -177,6 +178,7 @@ public class WoWClientService : IWoWClientService
             WoWClientType.Classic => "World of Warcraft Classic",
             WoWClientType.ClassicEra => "World of Warcraft Classic Era",
             WoWClientType.ClassicTitan => "World of Warcraft Classic Titan",
+            WoWClientType.Forever => "World of Warcraft Forever",
             WoWClientType.PTR => "World of Warcraft PTR",
             WoWClientType.XPTR => "World of Warcraft XPTR",
             WoWClientType.Beta => "World of Warcraft Beta",
@@ -235,6 +237,7 @@ public class WoWClientService : IWoWClientService
             "_classic_" => WoWClientType.Classic,
             "_classic_era_" => WoWClientType.ClassicEra,
             "_classic_titan_" => WoWClientType.ClassicTitan,
+            "_forever_" => WoWClientType.Forever,
             "_ptr_" => WoWClientType.PTR,
             "_xptr_" => WoWClientType.XPTR,
             "_beta_" => WoWClientType.Beta,

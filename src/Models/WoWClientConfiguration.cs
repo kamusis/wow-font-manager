@@ -62,6 +62,7 @@ public enum WoWClientType
     Classic,
     ClassicEra,
     ClassicTitan,
+    Forever,
     PTR,
     XPTR,
     Beta
